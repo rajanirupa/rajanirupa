@@ -1,69 +1,127 @@
+<!-- ================================================== -->
+<!-- RAJANI RUPA | GITHUB PROFILE README -->
+<!-- ================================================== -->
+
 <div align="center">
 
-# ✨ Hi, I'm Rajani Rupa
+# Hey, I'm Rajani Rupa! 👋
 
-### B.Tech AIML Student • AI/ML & Data Enthusiast • Aspiring AI & Data Professional
+### AI/ML Enthusiast · Full-Stack Developer · Data Analytics
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=2563EB&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+with+Data+%26+Technology;Turning+Ideas+into+Practical+Solutions" alt="Typing introduction" />
 
 <p>
-  <a href="https://www.linkedin.com/in/rajani-rupa-mudragadda-913a65373">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://github.com/rajanirupa">
+    <img src="https://img.shields.io/badge/GitHub-rajanirupa-181717?style=flat-square&logo=github" alt="GitHub"/>
   </a>
-  <a href="mailto:rajanirupamudragadda@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="https://www.linkedin.com/in/rajani-rupa-mudragadda-913a65373">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"/>
   </a>
 </p>
+
+*Learning continuously. Building thoughtfully. Improving every day.*
 
 </div>
 
 ---
 
-## 💫 About Me
+## 👩‍💻 About Me
 
-Hi!  I'm **Rajani Rupa**, a **B.Tech student specializing in Artificial Intelligence and Machine Learning**.
+I'm Rajani Rupa, a B.Tech student specializing in **Artificial Intelligence and Machine Learning**.
 
-🎓 Currently pursuing my B.Tech in **CSE (Artificial Intelligence & Machine Learning)**.
+I'm interested in exploring how intelligent systems, data and software development can come together to solve practical problems.
 
-🚀 Currently a **Trainee at Calibo AI Academy**, where I'm developing my understanding of AI and real-world digital solutions.
-
-🤖 I'm interested in **Artificial Intelligence, Machine Learning, Data & Analytics, and Software Development**.
-
-🏆 I enjoy participating in **hackathons and innovation-focused challenges**, where I work on practical problems and turn ideas into working solutions.
-
-💡 My learning approach is simple **learn → build → experiment → improve**.
-
-🌱 I'm continuously strengthening my fundamentals while exploring how AI and data can be used to create meaningful and practical applications.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Developing my skills in Data Analytics and visualization.
+- 💻 Learning to build full-stack applications.
+- 🚀 Interested in hackathons and real-world problem solving.
+- 🌱 Following a simple approach: **Learn → Build → Experiment → Improve.**
 
 ---
 
-## 🌟 What I'm Working Towards
+## 🧰 Tech Stack & Tools
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+**Web Development**
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+</p>
+
+**AI, Data & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-8A63D2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Data_Analytics-159D8C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+I enjoy working on projects that combine technology with practical problem solving.
+
+<!-- Add project cards here as repositories become ready.
+     Each project should link to its actual GitHub repository. -->
+
+<!-- PROJECT 1 -->
+<!--
+### 🔹 Project Name
+Short project description.
+
+**Technologies:** Python · React · SQL
+
+[View Repository](REPOSITORY_LINK)
+-->
+
+*Featured projects will be added here as they are developed, tested and published.*
+
+---
+
+## 🎯 What I'm Currently Exploring
 
 <table>
 <tr>
 <td width="50%">
 
 ### 🤖 AI & Machine Learning
-Exploring intelligent systems, machine learning concepts and practical AI applications.
+
+Exploring ML concepts, intelligent systems and practical AI applications.
 
 </td>
 <td width="50%">
 
-### 📊 Data & Analytics
-Building a strong foundation in data handling, analysis and data-driven thinking.
+### 📊 Data Analytics
+
+Strengthening data handling, visualization and analytical thinking.
 
 </td>
 </tr>
-
 <tr>
 <td width="50%">
 
-### 💻 Software Development
-Learning to turn ideas into functional and user-friendly applications.
+### 💻 Full-Stack Development
+
+Learning to build functional applications with frontend and backend technologies.
 
 </td>
 <td width="50%">
 
-### 🚀 Real-World Innovation
-Building projects around problems that actually matter.
+### 💡 Problem Solving
+
+Turning ideas into useful solutions through experimentation and development.
 
 </td>
 </tr>
@@ -71,104 +129,42 @@ Building projects around problems that actually matter.
 
 ---
 
-## 🧠 Tech & Tools
+## 🏆 Learning & Achievements
 
-### Languages
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### Web & Development
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
-
-### Areas of Interest
-
-<p>
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-6C63FF?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Machine%20Learning-8E67D4?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Data%20%26%20Analytics-00B894?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Problem%20Solving-FF7675?style=for-the-badge&logoColor=white" />
-</p>
+- Quantum Fundamentals Program — WISER, in collaboration with Amaravati Quantum Valley and Qubitech.
+- Smart India Hackathon — Participation.
+- India AI Impact Summit 2026 — Participation.
+- SentinelX AI — Third-place achievement in an online hackathon.
 
 ---
 
-## 🚀 Featured Projects
+## 📊 GitHub Activity
 
-### 🛡️ SentinelX
-**AI-powered Cybersecurity & Intrusion Detection**
+<div align="center">
 
-A cybersecurity-focused project designed around threat monitoring, intrusion detection, connected devices, reports and AI-assisted security analysis.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rajanirupa&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748b" alt="GitHub statistics"/>
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajanirupa&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=64748b" alt="Most used languages"/>
 
-### 🏙️ CivicPulse AI
-**Smart City Infrastructure Risk Prioritization**
-
-An AI-based solution focused on identifying infrastructure risks, understanding contributing factors and helping prioritize repair decisions.
+</div>
 
 ---
 
-### 🏥 Sanjeevani-Q
-**Quantum-Resilient AI for Rural Telemedicine**
+## 🤝 Let's Connect
 
-A rural healthcare concept combining AI, secure communication, low-network accessibility and quantum-resilient security concepts.
+I'm always interested in learning, sharing ideas and connecting with people who enjoy building technology.
 
----
+<div align="center">
 
-### ♻️ EcoCycle AI
-**AI-powered Waste Management**
+<a href="https://github.com/rajanirupa">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/rajani-rupa-mudragadda-913a65373">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-A digital platform concept connecting waste collection, categorization, customers, dealers and sustainable waste management workflows.
+<br/>
 
----
+**Thanks for visiting my profile!** 💙
 
-### ⚡ GridGuard
-**AI-based Power Grid & Equipment Monitoring**
-
-An intelligent monitoring concept focused on detecting abnormal equipment behaviour and supporting predictive maintenance.
-
----
-
-### 📔 Digital Diary
-**Personal Digital Diary & Self-Growth Platform**
-
-A digital space designed around personal memories, experiences, growth and different areas of life.
-
----
-
-## 🏆 Achievements & Hackathons
-
-<p>
-
-🥉 **3rd Prize — SpamShield AI Hackathon**
-
-🚀 **Smart India Hackathon — Participant**
-
-🤖 **India AI Impact Summit 2026 — Participant**
-
-⚛️ **WISER Quantum Fundamentals Program**
-
-💡 **Multiple AI & Innovation-focused Projects**
-
-</p>
-
----
-
-## 📜 Certifications & Learning
-
-- 🤖 Generative AI & Prompt Engineering
-- ⚛️ WISER Quantum Fundamentals Program
-- 🧠 Generative AI in Action — IBM
-- 🚀 Smart India Hackathon Participation
-- 🌐 India AI Impact Summit 2026
-
----
+</div>
