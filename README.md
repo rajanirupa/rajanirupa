@@ -138,17 +138,7 @@ Turning ideas into useful solutions through experimentation and development.
 
 ---
 
-## 📊 GitHub Activity
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rajanirupa&show_icons=true&theme=transparent&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748b" alt="GitHub statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajanirupa&layout=compact&theme=transparent&hide_border=true&title_color=2563EB&text_color=64748b" alt="Most used languages"/>
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
